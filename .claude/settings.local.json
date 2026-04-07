@@ -1,0 +1,12 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(npm run:*)",
+      "Bash(powershell -Command \"\nGet-Content 'C:/Users/viney/OneDrive/Documentos/edu-gamify-frontend/src/pages/AdminPage.tsx' | ForEach-Object { $_ -replace \\\\\"templateColumns=\\\\{\\\\{ base: '1fr', md: 'repeat\\\\\\(2, lg: 'repeat\\\\\\(4, 1fr\\\\\\)' \\\\}\\\\\", \\\\\"templateColumns={{ base: '1fr', md: 'repeat\\(2, 1fr\\)', lg: 'repeat\\(4, 1fr\\)' }}\\\\\" } | Set-Content 'C:/Users/viney/OneDrive/Documentos/edu-gamify-frontend/src/pages/AdminPage.tsx'\nWrite-Host 'AdminPage.tsx corrigido'\n\")",
+      "Bash(node:*)",
+      "Bash(kill -9 492 454)",
+      "Bash(grep -E \"\\\\.\\(tsx|ts|json\\)$\")",
+      "Bash(npm install:*)"
+    ]
+  }
+}
